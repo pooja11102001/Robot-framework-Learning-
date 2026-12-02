@@ -2,6 +2,7 @@ selenium-screenshot-*.png
 output.xml
 log.html
 report.html
+
 __pycache__/
 .idea/
 venv/
