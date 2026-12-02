@@ -4,6 +4,7 @@ Library    SeleniumLibrary
 
 *** Test Cases ***
 Handling alerts
+    #opening the browser
     open browser    https://testautomationpractice.blogspot.com/    chrome
     maximize browser window
     click element    xpath://*[@id="confirmBtn"]
