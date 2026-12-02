@@ -1,0 +1,6 @@
+*** Test Cases ***;${username};${password}
+Valid user empty pass;tomsmith;${EMPTY}
+Valid user wrong pass;tomsmith;abc
+Wrong user valid pass;wronguser;SuperSecretPassword!
+Wrong user empty pass;wronguser;${EMPTY}
+Wrong user wrong pass;wronguser;xyz
